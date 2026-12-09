@@ -1,0 +1,15 @@
+C:\Programmering\Programmering_inlämmning\Inlämmning_1\bin\Debug\net10.0\Inlämmning_1.exe
+C:\Programmering\Programmering_inlämmning\Inlämmning_1\bin\Debug\net10.0\Inlämmning_1.deps.json
+C:\Programmering\Programmering_inlämmning\Inlämmning_1\bin\Debug\net10.0\Inlämmning_1.runtimeconfig.json
+C:\Programmering\Programmering_inlämmning\Inlämmning_1\bin\Debug\net10.0\Inlämmning_1.dll
+C:\Programmering\Programmering_inlämmning\Inlämmning_1\bin\Debug\net10.0\Inlämmning_1.pdb
+C:\Programmering\Programmering_inlämmning\Inlämmning_1\obj\Debug\net10.0\Inlämmning_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programmering\Programmering_inlämmning\Inlämmning_1\obj\Debug\net10.0\Inlämmning_1.AssemblyInfoInputs.cache
+C:\Programmering\Programmering_inlämmning\Inlämmning_1\obj\Debug\net10.0\Inlämmning_1.AssemblyInfo.cs
+C:\Programmering\Programmering_inlämmning\Inlämmning_1\obj\Debug\net10.0\Inlämmning_1.csproj.CoreCompileInputs.cache
+C:\Programmering\Programmering_inlämmning\Inlämmning_1\obj\Debug\net10.0\Inlämmning_1.dll
+C:\Programmering\Programmering_inlämmning\Inlämmning_1\obj\Debug\net10.0\refint\Inlämmning_1.dll
+C:\Programmering\Programmering_inlämmning\Inlämmning_1\obj\Debug\net10.0\Inlämmning_1.pdb
+C:\Programmering\Programmering_inlämmning\Inlämmning_1\obj\Debug\net10.0\Inlämmning_1.genruntimeconfig.cache
+C:\Programmering\Programmering_inlämmning\Inlämmning_1\obj\Debug\net10.0\ref\Inlämmning_1.dll
+C:\Programmering\Programmering_inlämmning\Inlämmning_1\obj\Debug\net10.0\Inl_mmni.CA9588C5.Up2Date

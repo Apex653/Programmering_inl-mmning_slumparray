@@ -1,0 +1,15 @@
+C:\Programmering\Programmering_inlämmning\inlämmning_3\bin\Debug\net10.0\inlämmning_3.exe
+C:\Programmering\Programmering_inlämmning\inlämmning_3\bin\Debug\net10.0\inlämmning_3.deps.json
+C:\Programmering\Programmering_inlämmning\inlämmning_3\bin\Debug\net10.0\inlämmning_3.runtimeconfig.json
+C:\Programmering\Programmering_inlämmning\inlämmning_3\bin\Debug\net10.0\inlämmning_3.dll
+C:\Programmering\Programmering_inlämmning\inlämmning_3\bin\Debug\net10.0\inlämmning_3.pdb
+C:\Programmering\Programmering_inlämmning\inlämmning_3\obj\Debug\net10.0\inlämmning_3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programmering\Programmering_inlämmning\inlämmning_3\obj\Debug\net10.0\inlämmning_3.AssemblyInfoInputs.cache
+C:\Programmering\Programmering_inlämmning\inlämmning_3\obj\Debug\net10.0\inlämmning_3.AssemblyInfo.cs
+C:\Programmering\Programmering_inlämmning\inlämmning_3\obj\Debug\net10.0\inlämmning_3.csproj.CoreCompileInputs.cache
+C:\Programmering\Programmering_inlämmning\inlämmning_3\obj\Debug\net10.0\inlämmning_3.dll
+C:\Programmering\Programmering_inlämmning\inlämmning_3\obj\Debug\net10.0\refint\inlämmning_3.dll
+C:\Programmering\Programmering_inlämmning\inlämmning_3\obj\Debug\net10.0\inlämmning_3.pdb
+C:\Programmering\Programmering_inlämmning\inlämmning_3\obj\Debug\net10.0\inlämmning_3.genruntimeconfig.cache
+C:\Programmering\Programmering_inlämmning\inlämmning_3\obj\Debug\net10.0\ref\inlämmning_3.dll
+C:\Programmering\Programmering_inlämmning\inlämmning_3\obj\Debug\net10.0\inl_mmni.BC7CC9A5.Up2Date

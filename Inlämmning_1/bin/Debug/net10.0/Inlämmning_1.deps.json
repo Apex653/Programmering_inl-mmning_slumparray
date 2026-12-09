@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Inlämmning_1/1.0.0": {
+        "runtime": {
+          "Inlämmning_1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Inlämmning_1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
